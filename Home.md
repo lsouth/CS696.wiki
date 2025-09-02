@@ -11,7 +11,7 @@
 | 7 | 10/7 | Interaction design | Read [Interaction design readings](https://github.com/lsouth/CS696/wiki/Readings#interaction-design) |
 | 8 | 10/14 | Interaction design | Complete Designing with interaction assignment |
 | 9 | 10/21 | Accessibility | Read [Accessibility readings](https://github.com/lsouth/CS696/wiki/Readings#accessibility) |
-| 10 | 10/28 | Interaction design | Complete [Accessibility audit](https://github.com/lsouth/HCI-UNH/wiki/DS5:-Accessibility-audit) assignment |
+| 10 | 10/28 | Accessibility | Complete [Accessibility audit](https://github.com/lsouth/HCI-UNH/wiki/DS5:-Accessibility-audit) assignment |
 | 11 | 11/4 | Project | Read [HCI research readings](https://github.com/lsouth/CS696/wiki/Readings#hci-research) readings |
 | 12 | 11/11 | Project | Complete project proposal assignment |
 | 13 | 11/18 | Project | Be ready to discuss progress in class meeting |
