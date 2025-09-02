@@ -4,7 +4,7 @@
 | Week | Date | Topic | Assignment due by Tuesday |
 | --- | --- | --- | --- | 
 | 2 | 9/2 | Needfinding | Read [Human-centered design readings](https://github.com/lsouth/CS696/wiki/Readings#human-centered-design) <br> |
-| 3 | 9/9 | Needfinding | Complete [Good design, bad design](https://github.com/lsouth/HCI-UNH/wiki/HW1:-Good-design,-bad-design) assignment (only Part 1 |
+| 3 | 9/9 | Needfinding | Complete [Good design, bad design](https://github.com/lsouth/HCI-UNH/wiki/HW1:-Good-design,-bad-design) assignment (only Part 1) |
 | 4 | 9/16 | Needfinding | Complete [Practicing observation](https://github.com/lsouth/HCI-UNH/wiki/DS1:-Practicing-observation) assignment |
 | 5 | 9/23 | Visual design | Read [Visual design readings](https://github.com/lsouth/CS696/wiki/Readings#visual-design) |
 | 6 | 9/30 | Visual design | Complete [Designing for others](https://github.com/lsouth/HCI-UNH/wiki/DS2:-Designing-for-others) assignment |
