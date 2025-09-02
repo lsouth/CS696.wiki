@@ -1,11 +1,9 @@
 # Textbooks
 * [**Cooper**] About Face: The Essentials of Interaction Design by Alan Cooper (any edition is fine, 4th ed will have the most recent examples)
 * [**Norman**] The Design of Everyday Things by Don Norman
-* [**Mackenzie**] Human-Computer Interaction: An Empirical Research Perspective by I. Scott Mackenzie
 
 # Human-centered design
 * Read [Learning to See](https://ia.net/topics/learning-to-see)
-* Read Mackenzie Chapter 2.1-2.7 (The Human Factor, Human Performance)
 * Read Cooper Chapter 3 (Modelling Users: Personas and Goals) up to but not including "Quantifying personas"
 * Read [Documenting your design process](https://github.com/lsouth/HCI-UNH/wiki/Documenting-your-design-process) for this course
 
