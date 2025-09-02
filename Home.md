@@ -17,3 +17,4 @@
 | 13 | 11/18 | Project | Be ready to discuss progress in class meeting |
 | 14 | 11/25 | Project | Be ready to discuss progress in class meeting |
 | 15 | 12/2 | Project | Project presentations |
+| 16 | 12/5 | Project | Final project writeup due |
