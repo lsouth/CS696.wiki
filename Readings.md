@@ -4,8 +4,9 @@
 
 # Human-centered design
 * Read [Learning to See](https://ia.net/topics/learning-to-see)
+* Read Norman Chapter 2 (The Psychology of Everyday Actions)
 * Read Cooper Chapter 3 (Modelling Users: Personas and Goals) up to but not including "Quantifying personas"
-* Read [Documenting your design process](https://github.com/lsouth/HCI-UNH/wiki/Documenting-your-design-process) for this course
+* Read [Documenting your design process](https://github.com/lsouth/HCI-UNH/wiki/Documenting-your-design-process)
 
 # Visual design
 * Read Norman Chapter 1 (The Psychopathology of Everyday Things)
@@ -19,6 +20,7 @@
 * Read Cooper Chapter 8 (Digital etiquette)
 * Read Cooper Chapter 9 (Platform and posture)
 * Read Cooper Chapter 13 (Metaphors, idioms, and affordances)
+* Read Norman Chapter 5 (Human error? No, bad design)
 
 # Accessibility
 * Watch [Abilities and Barriers](https://www.youtube.com/watch?v=bm8h1p9knzY&list=PL_Y8NA4dHjfWgUHQOkK5jVYlzekcjbiso) YouTube playlist
