@@ -27,3 +27,8 @@
 * Read "Related Approaches: Value-Sensitive Design, Universal Design, Inclusive Design" in [Design Justice](https://drive.google.com/file/d/1idqLQU8u5GlvpNaAR36UGRBzISlTsLIP/view?usp=sharing) (approx. pages 14-19 in the PDF, up to the section "Retooling for Design Justice")
 * Read [Essential Components of Web Accessibility](https://www.w3.org/WAI/fundamentals/components/)
 * Read [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/)
+
+# HCI research
+* Read [How to read a paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
+* Read [Seven research contributions in HCI](https://faculty.washington.edu/wobbrock/pubs/Wobbrock-2012.pdf)
+* Read [How to seriously read a scientific paper](https://www.science.org/content/article/how-seriously-read-scientific-paper)
