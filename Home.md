@@ -13,7 +13,7 @@
 | 9 | 10/21 | Accessibility | Read [Accessibility readings](https://github.com/lsouth/CS696/wiki/Readings#accessibility) |
 | 10 | 10/28 | Accessibility | Complete [Accessibility audit](https://github.com/lsouth/HCI-UNH/wiki/DS5:-Accessibility-audit) assignment |
 | 11 | 11/4 | Project | Read [HCI research readings](https://github.com/lsouth/CS696/wiki/Readings#hci-research)<br>Complete project proposal assignment |
-| 12 | 11/11 | Project | Be ready to discuss progress in class meeting |
+| 12 | 11/11 | Project | No class meeting (Veteran's day) |
 | 13 | 11/18 | Project | Be ready to discuss progress in class meeting |
 | 14 | 11/25 | Project | Be ready to discuss progress in class meeting |
 | 15 | 12/2 | Project | Project presentations |
