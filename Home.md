@@ -9,7 +9,7 @@
 | 5 | 9/23 | Visual design | Read [Visual design readings](https://github.com/lsouth/CS696/wiki/Readings#visual-design) |
 | 6 | 9/30 | Visual design | Complete [Designing for others](https://github.com/lsouth/HCI-UNH/wiki/DS2:-Designing-for-others) assignment |
 | 7 | 10/7 | Interaction design | Read [Interaction design readings](https://github.com/lsouth/CS696/wiki/Readings#interaction-design) |
-| 8 | 10/14 | Interaction design | Complete [Designing with interaction assignment](https://github.com/lsouth/HCI-UNH/wiki/DS3:-Designing-with-interaction) |
+| 8 | 10/14 | Interaction design | Complete [Designing with interaction](https://github.com/lsouth/HCI-UNH/wiki/DS3:-Designing-with-interaction) assignment |
 | 9 | 10/21 | Accessibility | Read [Accessibility readings](https://github.com/lsouth/CS696/wiki/Readings#accessibility) |
 | 10 | 10/28 | Accessibility | Complete [Accessibility audit](https://github.com/lsouth/HCI-UNH/wiki/DS5:-Accessibility-audit) assignment |
 | 11 | 11/4 | Project | Read [HCI research readings](https://github.com/lsouth/CS696/wiki/Readings#hci-research)<br>Complete project proposal assignment |
